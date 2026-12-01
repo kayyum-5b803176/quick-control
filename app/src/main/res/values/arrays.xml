@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Order must match SettingsStore.AUTO_HIDE_OPTIONS. -->
+    <string-array name="auto_hide_timeout_labels">
+        <item>3 seconds</item>
+        <item>5 seconds</item>
+        <item>10 seconds</item>
+        <item>15 seconds</item>
+    </string-array>
+
+    <!-- Order must match Edge.LEFT, Edge.RIGHT. -->
+    <string-array name="sidebar_edge_labels">
+        <item>Left edge</item>
+        <item>Right edge</item>
+    </string-array>
+</resources>

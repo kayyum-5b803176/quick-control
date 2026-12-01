@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Brightness. Special permission: must be granted via ACTION_MANAGE_WRITE_SETTINGS,
+         checked at runtime with Settings.System.canWrite(). -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- Volume. adjustStreamVolume() itself needs no permission, but this is the
+         conventional declaration for an app whose purpose is changing audio settings. -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!--
+      NOTE ON android.permission.CAMERA — deliberately NOT declared.
+
+      CameraManager.setTorchMode() does NOT require the CAMERA permission; it is
+      callable by any app on a device with a flash unit. Declaring CAMERA here would
+      trigger the Play Console camera-permission declaration flow, show a scary
+      "Camera" entry on the store listing, and grant the app nothing it needs.
+      If you later add actual camera capture, uncomment the line below.
+
+      <uses-permission android:name="android.permission.CAMERA" />
+    -->
+
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+
+    <!--
+      NOTE ON android.permission.SYSTEM_ALERT_WINDOW — deliberately NOT declared.
+      TYPE_ACCESSIBILITY_OVERLAY windows are drawn on the authority of the bound
+      accessibility service. Adding the overlay permission would be redundant.
+    -->
+
+    <!-- Package visibility (Android 11+) so the per-app hide list can enumerate
+         launchable apps without QUERY_ALL_PACKAGES. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QuickControls">
+
+        <activity
+            android:name=".settings.SettingsActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".settings.AppPickerActivity"
+            android:exported="false"
+            android:label="@string/title_app_picker"
+            android:parentActivityName=".settings.SettingsActivity" />
+
+        <activity
+            android:name=".settings.CalibrationActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:label="@string/title_calibration"
+            android:theme="@style/Theme.QuickControls.Calibration" />
+
+        <service
+            android:name=".QuickControlsService"
+            android:exported="true"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+    </application>
+</manifest>

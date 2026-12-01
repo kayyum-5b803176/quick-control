@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Collapsed edge tab. The outer frame is wider than the visible bar so the touch
+  target stays comfortable while the bar itself stays unobtrusive.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="14dp"
+    android:layout_height="72dp">
+
+    <View
+        android:layout_width="6dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:alpha="0.45"
+        android:background="@drawable/bg_handle" />
+</FrameLayout>

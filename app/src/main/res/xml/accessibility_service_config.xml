@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds|flagRequestAccessibilityButton"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.example.quickcontrols.settings.SettingsActivity"
+    android:summary="@string/accessibility_service_summary" />
+<!--
+  IMPORTANT: requesting the accessibility button is done via the flagRequestAccessibilityButton
+  VALUE inside android:accessibilityFlags above — it is NOT a separate boolean attribute.
+  There is no "android:canRequestAccessibilityButton" attribute; that name does not exist
+  in the Android framework at any API level. (Confirmed against Google's own guide at
+  developer.android.com/guide/topics/ui/accessibility/services, which shows this exact
+  flagRequestAccessibilityButton pattern inside accessibilityFlags.)
+
+  For services with targetSdkVersion > 29 (Q), the platform ignores the equivalent runtime
+  flag (AccessibilityServiceInfo.FLAG_REQUEST_ACCESSIBILITY_BUTTON set in Kotlin/Java code)
+  and only reads this from the XML metadata file — so this line is required, not optional,
+  for this project (targets API 34). Without it, isAccessibilityButtonAvailable() returns
+  false and the accessibility button never becomes available to this service.
+-->
+

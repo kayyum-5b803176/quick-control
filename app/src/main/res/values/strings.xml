@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Controls</string>
+
+    <!-- Accessibility service -->
+    <string name="accessibility_service_label">Quick Controls panel</string>
+    <string name="accessibility_service_summary">Shows a tap-only panel for brightness, volume, torch and screen lock.</string>
+    <string name="accessibility_service_description">Quick Controls uses the accessibility service to do five things, and nothing else. It draws its control panel on top of other apps. It responds when you tap the system accessibility button. It locks the screen when you tap the lock button. It checks whether the on-screen keyboard is open and which app is in the foreground, so the panel can move out of the way. In Float bubble mode only, when you tap the bubble it passes that single tap through to the app underneath at the exact point you touched, so the bubble does not block what is behind it. It never performs a tap you did not make, does not automate anything, and does not read, record, store or transmit the contents of your screen. It does not connect to the internet.</string>
+
+    <!-- Panel -->
+    <string name="brightness">Brightness</string>
+    <string name="volume">Volume</string>
+    <string name="minus">\u2212</string>
+    <string name="plus">+</string>
+    <string name="brightness_down">Decrease brightness</string>
+    <string name="brightness_up">Increase brightness</string>
+    <string name="volume_down">Decrease volume</string>
+    <string name="volume_up">Increase volume</string>
+    <string name="lock_screen">Lock screen</string>
+    <string name="close_panel">Close panel</string>
+    <string name="torch_on">Torch on</string>
+    <string name="torch_off">Torch off</string>
+    <string name="torch_unavailable">Torch is unavailable right now</string>
+    <string name="handle_content_description">Open Quick Controls</string>
+
+    <!-- Readouts -->
+    <string name="brightness_value">Brightness %1$d%%</string>
+    <string name="volume_value">%1$s %2$d%%</string>
+    <string name="value_unknown">\u2014</string>
+    <string name="brightness_needs_permission">Permission needed</string>
+    <string name="brightness_permission_required">Grant \"Modify system settings\" to change brightness</string>
+
+    <!-- Audio stream labels -->
+    <string name="stream_media">Media</string>
+    <string name="stream_call">Call</string>
+    <string name="stream_ring">Ring</string>
+
+    <!-- Settings screen -->
+    <string name="section_service">Accessibility service</string>
+    <string name="service_explainer">Quick Controls runs as an accessibility service. Android does not let an app turn this on for you, so open the system settings below and enable Quick Controls under Downloaded apps.</string>
+    <string name="open_accessibility_settings">Open accessibility settings</string>
+    <string name="status_service_enabled">Enabled</string>
+    <string name="status_service_disabled">Not enabled</string>
+
+    <string name="section_brightness_permission">Brightness permission</string>
+    <string name="write_settings_explainer">Changing screen brightness needs the special \"Modify system settings\" permission. Volume, torch and screen lock work without it.</string>
+    <string name="grant_write_settings">Grant modify system settings</string>
+    <string name="status_write_granted">Granted</string>
+    <string name="status_write_denied">Not granted</string>
+
+    <string name="section_mode">Display mode</string>
+    <string name="mode_button">Accessibility button — panel opens when you tap the system accessibility button</string>
+    <string name="mode_sidebar">Edge sidebar — a slim handle sits on a screen edge</string>
+    <string name="mode_float">Float bubble — a small circle at a fixed spot; tap passes through to the app, hold opens the panel</string>
+    <string name="mode_button_caveat">Some Android versions (heavily customized ones especially) don\'t expose a usable on-screen accessibility button, or need it assigned separately under Settings → Accessibility → Accessibility button. If tapping does nothing, or toggles the service on/off instead of opening the panel, use Edge sidebar mode instead — swipe up or down on the handle to open the panel.</string>
+
+    <string name="section_auto_hide">Auto-hide</string>
+    <string name="auto_hide_panel">Close the panel automatically</string>
+    <string name="auto_hide_timeout_label">Close after</string>
+
+    <string name="section_sidebar">Edge sidebar</string>
+    <string name="sidebar_drag_to_reposition">Allow dragging the handle</string>
+    <string name="sidebar_default_edge_label">Default edge</string>
+
+    <string name="section_hidden_apps">Hide in these apps</string>
+    <string name="hidden_apps_explainer">The panel and handle stay hidden while one of these apps is in the foreground. The panel also hides on its own whenever the keyboard is open.</string>
+    <string name="hidden_apps_empty">No apps added yet.</string>
+    <string name="add_apps">Add apps</string>
+    <string name="remove_app">Remove from list</string>
+
+    <!-- Float mode -->
+    <string name="bubble_content_description">Quick Controls bubble. Hold to open controls.</string>
+    <string name="section_float">Float bubble position</string>
+    <string name="float_explainer">The bubble stays at a fixed spot. A quick tap is passed through to the app underneath it; hold for about half a second to open the controls. Calibrate each orientation separately — the bubble jumps to the matching position when you rotate.</string>
+    <string name="calibrate_portrait">Calibrate portrait position</string>
+    <string name="calibrate_landscape">Calibrate landscape position</string>
+    <string name="calibrate_instructions_portrait">Tap where you want the bubble in portrait, then Save.</string>
+    <string name="calibrate_instructions_landscape">Tap where you want the bubble in landscape, then Save.</string>
+    <string name="calibrate_save">Save</string>
+    <string name="calibrate_cancel">Cancel</string>
+    <string name="float_position_value">%1$s: %2$d%%, %3$d%%</string>
+    <string name="float_position_unset">%1$s: not calibrated (using default)</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+    <string name="reset_position">Reset</string>
+    <string name="title_calibration">Calibrate bubble position</string>
+
+    <!-- App picker -->
+    <string name="title_app_picker">Choose apps</string>
+    <string name="select_app">Select app</string>
+    <string name="save_selection">Save</string>
+</resources>

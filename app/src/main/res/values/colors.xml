@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3E6DFF</color>
+    <color name="accent">#3E6DFF</color>
+    <color name="launcher_background">#1B1F2A</color>
+
+    <!-- Overlay panel -->
+    <color name="panel_background">#F21B1F2A</color>
+    <color name="panel_stroke">#33FFFFFF</color>
+    <color name="panel_text">#F2FFFFFF</color>
+    <color name="button_background">#33FFFFFF</color>
+    <color name="handle_background">#FFFFFFFF</color>
+    <color name="ripple">#55FFFFFF</color>
+    <color name="icon">#FFFFFFFF</color>
+    <color name="icon_muted">#8A8A8A</color>
+
+    <color name="calibration_scrim">#99000000</color>
+
+    <!-- Settings -->
+    <color name="text_muted">#757575</color>
+    <color name="status_ok">#1B7F3B</color>
+    <color name="status_warn">#B3261E</color>
+</resources>

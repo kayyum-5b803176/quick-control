@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Collapsed float bubble. Kept deliberately small and semi-transparent so it obscures as
+  little as possible of the app underneath, since a quick tap passes straight through it.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="52dp"
+    android:layout_height="52dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:alpha="0.55"
+        android:background="@drawable/bg_bubble"
+        android:elevation="4dp" />
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="center"
+        android:alpha="0.9"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_brightness" />
+</FrameLayout>

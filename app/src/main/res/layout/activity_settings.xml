@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Service status -->
+        <TextView
+            style="@style/QuickControls.SectionHeader"
+            android:text="@string/section_service" />
+
+        <TextView
+            android:id="@+id/tv_service_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/QuickControls.Caption"
+            android:text="@string/service_explainer" />
+
+        <Button
+            android:id="@+id/btn_open_accessibility"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/open_accessibility_settings" />
+
+        <!-- Brightness permission -->
+        <TextView
+            style="@style/QuickControls.SectionHeader"
+            android:text="@string/section_brightness_permission" />
+
+        <TextView
+            android:id="@+id/tv_write_settings_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/QuickControls.Caption"
+            android:text="@string/write_settings_explainer" />
+
+        <Button
+            android:id="@+id/btn_grant_write_settings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/grant_write_settings" />
+
+        <!-- Mode -->
+        <TextView
+            style="@style/QuickControls.SectionHeader"
+            android:text="@string/section_mode" />
+
+        <RadioGroup
+            android:id="@+id/rg_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rb_mode_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_button" />
+
+            <RadioButton
+                android:id="@+id/rb_mode_sidebar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_sidebar" />
+
+            <RadioButton
+                android:id="@+id/rb_mode_float"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_float" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/QuickControls.Caption"
+            android:text="@string/mode_button_caveat" />
+
+        <!-- Auto-hide -->
+        <TextView
+            style="@style/QuickControls.SectionHeader"
+            android:text="@string/section_auto_hide" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/sw_auto_hide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/auto_hide_panel" />
+
+        <TextView
+            style="@style/QuickControls.Caption"
+            android:text="@string/auto_hide_timeout_label" />
+
+        <Spinner
+            android:id="@+id/sp_auto_hide_timeout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <!-- Sidebar options -->
+        <LinearLayout
+            android:id="@+id/section_sidebar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/QuickControls.SectionHeader"
+                android:text="@string/section_sidebar" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_sidebar_drag"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sidebar_drag_to_reposition" />
+
+            <TextView
+                style="@style/QuickControls.Caption"
+                android:text="@string/sidebar_default_edge_label" />
+
+            <Spinner
+                android:id="@+id/sp_sidebar_edge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Float bubble -->
+        <LinearLayout
+            android:id="@+id/section_float"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/QuickControls.SectionHeader"
+                android:text="@string/section_float" />
+
+            <TextView
+                style="@style/QuickControls.Caption"
+                android:text="@string/float_explainer" />
+
+            <TextView
+                android:id="@+id/tv_float_portrait"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_calibrate_portrait"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/calibrate_portrait" />
+
+                <Button
+                    android:id="@+id/btn_reset_portrait"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/reset_position" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_float_landscape"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_calibrate_landscape"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/calibrate_landscape" />
+
+                <Button
+                    android:id="@+id/btn_reset_landscape"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/reset_position" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Hidden apps -->
+        <TextView
+            style="@style/QuickControls.SectionHeader"
+            android:text="@string/section_hidden_apps" />
+
+        <TextView
+            style="@style/QuickControls.Caption"
+            android:text="@string/hidden_apps_explainer" />
+
+        <TextView
+            android:id="@+id/tv_hidden_apps_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/hidden_apps_empty"
+            android:textStyle="italic" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_hidden_apps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:nestedScrollingEnabled="false" />
+
+        <Button
+            android:id="@+id/btn_add_hidden_app"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/add_apps" />
+    </LinearLayout>
+</ScrollView>
